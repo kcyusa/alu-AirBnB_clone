@@ -5,6 +5,8 @@ import cmd
 import models
 
 
+import utils.transport
+import utils.session
 class HBNBCommand(cmd.Cmd):
     prompt = "(hbnb) "
 
